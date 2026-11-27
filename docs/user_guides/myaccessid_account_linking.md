@@ -5,7 +5,7 @@ MyAccessID allows to merge multiple identities into one MyAccessID identity. By 
 To link identities, please follow these steps:
 
 1. Login to [MyAccessID profile management page](https://profile.myacademicid.org/profile) 
-2. Click on "Linked Accounts"
+2. Click on "Linked Accounts
    ![Profile page](../assets/AccessIDProfile1_fix.png)
 
 3. Now you can see the table with your linked accounts. 
