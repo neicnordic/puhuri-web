@@ -1,12 +1,13 @@
 # Adding SSH key to MyAccessID profile
 
-1. Login to the MyAccessID profile [management page](https://mms.myaccessid.org/fed-apps/profile/).
-2. Click “Settings” from the left-side menu.
+1. Login to the MyAccessID profile [management page](https://profile.myacademicid.org/profile).
+2. Click “Authentication” from the left-side menu.
 3. Click on “SSH Keys”
-   ![MyAccessID settings](../assets/myaccessid_settings.png)
+   ![MyAccessID settings](../assets/ProfilesshKeys1.png)
+   ![MyAccessID settings](../assets/ProfilesshKeys.png)
 
 4. Click on “New Key” and then add the public part of your SSH key and save the key by clicking “Add SSH key”.
-   ![MyAccessID SSH-key](../assets/myaccessid_sshkey.png)
+   ![MyAccessID SSH-key](../assets/ProfilesshKeys2.png)
 
 5. Key propagation to the service provider may take 1-2 hours.
 
