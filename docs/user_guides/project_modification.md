@@ -41,6 +41,54 @@
 </video>
 
 
+## Accepting Terms of Service
+
+Some service offerings require users to accept their specific Terms of Service (ToS) before accessing the associated resources.
+
+When you are added to a project or granted access to a new resource, you may be required to review and accept the Terms of Service of the associated service offering.
+
+### Checking pending Terms of Service
+
+1. Log in to the Puhuri Portal.
+2. Open your profile by clicking on your profile icon in the top-right corner and selecting **User dashboard**.
+3. If there are any Terms of Service that you have not yet accepted, a **Pending terms of service** notification will appear on your dashboard.
+
+    ![Pending terms of service on the user dashboard](../assets/ToU1.png)
+
+4. Navigate to the **ToS management** tab. Here you can see the service offerings associated with your account and their current consent status.
+5. Expand the relevant service offering by clicking the arrow next to its name.
+
+    ![Terms of Service management](../assets/ToU2.png)
+
+### Accepting Terms of Service
+
+1. Open the **Terms of Service** tab under the relevant service offering.
+2. Click the three-dot menu under the **Actions** column and proceed with reviewing the terms.
+
+    ![Reviewing the Terms of Service](../assets/ToU3.png)
+
+3. Review and accept the applicable Terms of Service.
+
+    ![Accepting Terms of Service](../assets/ToU5.png)
+
+4. Once the Terms of Service have been accepted, the consent status will change from **Not Accepted** to **Accepted**.
+
+### Viewing associated resources
+
+Under the **Resources** tab, you can view the resources and projects associated with the selected service offering.
+
+This allows you to identify which of your project resources are subject to the Terms of Service.
+
+![Associated resources and accepted consent status](../assets/ToU4.png)
+
+!!! note
+    Accepting the general terms during account registration does not replace the requirement to accept the Terms of Service of individual service offerings.
+
+    If you are added to a new project or granted access to a new resource, check your **ToS management** section for any pending Terms of Service.
+
+
+
+
 
 !!! abstract "Feedback"   
     We welcome feedback from our users - it helps us to improve continually. Please email your suggestions to [support@puhuri.io](mailto:support@puhuri.io).
