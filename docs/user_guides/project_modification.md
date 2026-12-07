@@ -45,7 +45,7 @@
 
 Some service offerings require users to accept their specific Terms of Service (ToS) before accessing the associated resources.
 
-When you are added to a project or granted access to a new resource, you may be required to review and accept the Terms of Service of the associated service offering.
+Previously, the terms were accepted during account registration. Users must now review and accept the applicable Terms of Service separately for the service offerings associated with their projects.
 
 ### Checking pending Terms of Service
 
